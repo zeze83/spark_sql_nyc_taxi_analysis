@@ -13,6 +13,18 @@ The analysis scales familiar SQL analytics to **multi-million-row** datasets in 
 - Volume: ~10+ million trip records
 - Granularity: Trip-level data
 
+## Data Source
+Due to file size limitations, the raw Parquet data files are not included in this repository.
+
+The NYC Yellow Taxi trip records can be downloaded from the official NYC Taxi & Limousine Commission website:
+
+https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
+
+**Data used in this project:**
+- yellow_tripdata_2025-01.parquet  
+- yellow_tripdata_2025-02.parquet  
+- yellow_tripdata_2025-03.parquet  
+
 ## Tech Stack
 - Apache Spark 3.5.0
 - PySpark / Spark SQL
